@@ -13,8 +13,18 @@ Wi-Fi adapter diagnostics and guided setup for Arch Linux. GTK4/libadwaita inter
 
 **Python / GTK4 / NetworkManager** — [Screenshots & support limits](https://github.com/Logaric01000001/antena-arch#screenshots)
 
+### [logscope ↗](https://github.com/Logaric01000001/logscope)
+Summarizes SSH authentication activity from Linux auth logs: top failing IPs, usernames tried, and accepted logins that followed earlier failures. Standard library only, with unit tests and CI.
+
+**Python / CLI / Security** — [Usage and limits](https://github.com/Logaric01000001/logscope#usage)
+
+### [archcheck ↗](https://github.com/Logaric01000001/archcheck)
+Read-only health report for Arch Linux: orphaned packages, failed units, pending updates, `.pacnew` files and disk usage. It reports; it never changes the system.
+
+**Python / CLI / Arch Linux** — [Checks and limits](https://github.com/Logaric01000001/archcheck#checks)
+
 ### [MyDotfiles ↗](https://github.com/Logaric01000001/MyDotfiles)
-An Arch Linux workspace built around Niri, Noctalia, Kitty and Zsh, with shell utilities and configuration files. A personal setup to inspect and adapt, with installation effects documented.
+An Arch Linux environment reference built around Niri, Noctalia, Kitty and Zsh, with an installer that documents its effects. Read it, copy what you need, adapt it.
 
 **Linux / Wayland / Bash** — [Explore the configuration](https://github.com/Logaric01000001/MyDotfiles#whats-inside)
 
