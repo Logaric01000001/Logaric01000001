@@ -1,3 +1,3 @@
-# Brand assets
+# Assets
 
-Original Logaric banner generated for this profile. Visual direction and prompt are documented in ../BRAND.md.
+Profile banner used by the README.

@@ -29,6 +29,10 @@ An Express prototype that receives emergency-admission events, checks JSON polic
 - Separate implemented behavior from hardware verification and future work.
 - Learn security through authorized labs, code review and careful documentation.
 
+## Open to work
+
+Looking for junior or remote roles in software development, Linux and security. The best way to see how I work is the code and the notes above.
+
 ## Build with me
 
 Useful bug reports, documentation fixes and reproducible hardware observations are welcome. Start with a project's contribution guide or open an issue describing what you tried and what happened. Please remove credentials and personal information from logs.
