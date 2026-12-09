@@ -8,6 +8,4 @@ Desarrollo herramientas prácticas con Linux, Python, JavaScript y Bash mientras
 - **[MyDotfiles](https://github.com/Logaric01000001/MyDotfiles):** mi entorno Arch con Niri, Noctalia, Kitty y Zsh. Revisa el instalador y sus efectos antes de ejecutarlo.
 - **[EM](https://github.com/Logaric01000001/EM):** prototipo Express de eventos de admisión y notificaciones. Es un proyecto de aprendizaje, sin autenticación y no apto para datos reales.
 
-**Abierto a oportunidades:** busco roles junior o remotos en desarrollo de software, Linux y ciberseguridad.
-
 Acepto reportes reproducibles, mejoras de documentación y colaboración mediante Issues y pull requests. Puedes escribir en español o inglés. No incluyas credenciales ni información personal en reportes públicos.
